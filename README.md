@@ -170,6 +170,10 @@ npm run test:coverage
 npm run test:e2e
 ```
 
+#### Security scanning (`trivy-secret.yaml`)
+
+Jenkins CI runs Gitleaks, Trivy (`fs` & `image`), and Semgrep via `nabster-ci`. The repository includes [`trivy-secret.yaml`](trivy-secret.yaml) (auto-loaded by Trivy) with a narrow allow-rule scoped strictly to `yt_dlp/extractor/shahid.py` inside the third-party `yt-dlp` package installed in the Docker image, which upstream ships with a hardcoded public client key. All other files in the repository and container image remain fully scanned for secrets.
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- CONTRIBUTING -->
