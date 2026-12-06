@@ -19,12 +19,14 @@ RUN apk add --no-cache ca-certificates ffmpeg py3-pip python3 \
   && /opt/yt-dlp/bin/pip install --no-cache-dir yt-dlp \
   && ln -s /opt/yt-dlp/bin/yt-dlp /usr/local/bin/yt-dlp
 
-COPY --from=build /app/.output ./.output
-COPY package*.json ./
+COPY --from=build --chown=node:node /app/.output ./.output
+COPY --chown=node:node package*.json ./
 
 ENV NUXT_HOST=0.0.0.0
 ENV NUXT_PORT=3000
 ENV NODE_ENV=production
+
+USER node
 
 EXPOSE 3000
 

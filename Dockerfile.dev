@@ -9,13 +9,17 @@ RUN apk add --no-cache ca-certificates ffmpeg py3-pip python3 \
   && ln -s /opt/yt-dlp/bin/yt-dlp /usr/local/bin/yt-dlp
 
 COPY package*.json .npmrc ./
-RUN --mount=type=secret,id=npmrc,target=/root/.npmrc,required=true npm ci
+RUN --mount=type=secret,id=npmrc,target=/root/.npmrc,required=true npm ci \
+  && mkdir -p /app/.nuxt /app/node_modules/.cache /app/node_modules/.vite \
+  && chown node:node /app /app/.nuxt /app/node_modules /app/node_modules/.cache /app/node_modules/.vite
 
 ENV CHOKIDAR_USEPOLLING=true
 ENV NODE_ENV=development
 ENV NUXT_HOST=0.0.0.0
 ENV NUXT_PORT=3000
 ENV WATCHPACK_POLLING=true
+
+USER node
 
 EXPOSE 3000
 
