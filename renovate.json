@@ -4,5 +4,7 @@
     "github>nlabrazi/dev-platform//configs/renovate/base",
     "github>nlabrazi/dev-platform//configs/renovate/automerge"
   ],
-  "postUpdateOptions": ["npmInstallTwice"]
+  "constraints": {
+    "node": "26.13.1"
+  }
 }
