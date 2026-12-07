@@ -20,18 +20,18 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "nuxt": "^4.7.0",
+    "nuxt": "^4.7.1",
     "vue": "3.5.47"
   },
   "devDependencies": {
-    "@nlabrazi/config-biome": "^0.2.0",
-    "@nlabrazi/config-playwright": "^0.1.0",
-    "@nlabrazi/config-vitest": "^0.2.4",
-    "@nlabrazi/nuxt-layer": "^0.1.0",
+    "@nlabrazi/config-biome": "^0.2.1",
+    "@nlabrazi/config-playwright": "^0.1.1",
+    "@nlabrazi/config-vitest": "^0.3.0",
+    "@nlabrazi/nuxt-layer": "^0.1.1",
     "@nlabrazi/tsconfig": "^0.1.0",
-    "@nuxt/kit": "^4.7.0",
-    "@nuxtjs/tailwindcss": "^6.13.2",
-    "@types/node": "^26.6.6",
+    "@nuxt/kit": "^4.7.1",
+    "@nuxtjs/tailwindcss": "^6.14.0",
+    "@types/node": "^26.6.11",
     "@vitest/coverage-v8": "^5.1.2",
     "vitest": "^5.1.2",
     "vue-tsc": "^3.3.14"
