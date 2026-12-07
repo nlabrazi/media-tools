@@ -3,5 +3,6 @@
   "extends": [
     "github>nlabrazi/dev-platform//configs/renovate/base",
     "github>nlabrazi/dev-platform//configs/renovate/automerge"
-  ]
+  ],
+  "postUpdateOptions": ["npmInstallTwice"]
 }
