@@ -3,8 +3,5 @@
   "extends": [
     "github>nlabrazi/dev-platform//configs/renovate/base",
     "github>nlabrazi/dev-platform//configs/renovate/automerge"
-  ],
-  "constraints": {
-    "node": "26.13.1"
-  }
+  ]
 }
