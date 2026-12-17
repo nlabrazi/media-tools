@@ -148,7 +148,7 @@ npm run dev
 npm run build
 npm run preview
 
-# Or start the development container with hot reload (Dockerfile.dev + ~/.npmrc secret)
+# Or start the development container with hot reload (Dockerfile target dev + ~/.npmrc secret)
 docker compose up --build
 ```
 

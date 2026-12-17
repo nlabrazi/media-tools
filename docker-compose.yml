@@ -2,7 +2,8 @@ services:
   media-tools:
     build:
       context: .
-      dockerfile: Dockerfile.dev
+      dockerfile: Dockerfile
+      target: dev
       secrets:
         - npmrc
     container_name: media-tools
@@ -18,14 +19,10 @@ services:
       WATCHPACK_POLLING: "true"
     volumes:
       - .:/app
-      - media-tools-node-modules:/app/node_modules
-      - media-tools-nuxt:/app/.nuxt
+      - /app/node_modules
+      - /app/.nuxt
     restart: unless-stopped
 
 secrets:
   npmrc:
     file: ${NPMRC_FILE:-~/.npmrc}
-
-volumes:
-  media-tools-node-modules:
-  media-tools-nuxt:
