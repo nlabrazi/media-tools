@@ -2,6 +2,8 @@
 .git
 .nuxt
 .output
+playwright-report
+test-results
 coverage
 dist
 node_modules
